@@ -1,0 +1,8 @@
+sonar.projectKey=tu_project_key
+sonar.organization=tu_organizacion
+sonar.projectName=CRUD Productos
+sonar.sources=.
+sonar.exclusions=coverage/**,node_modules/**,tests/**
+
+# Importante: cobertura
+sonar.javascript.lcov.reportPaths=coverage/lcov.info

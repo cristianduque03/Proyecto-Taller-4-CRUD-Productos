@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1763341027194" clover="3.2.0">
+  <project timestamp="1763341027194" name="All files">
+    <metrics statements="23" coveredstatements="23" conditionals="8" coveredconditionals="8" methods="9" coveredmethods="9" elements="40" coveredelements="40" complexity="0" loc="23" ncloc="23" packages="1" files="1" classes="1"/>
+    <file name="productos.js" path="C:\Users\USER\Desktop\taller4-crud-productos-js\src\productos.js">
+      <metrics statements="23" coveredstatements="23" conditionals="8" coveredconditionals="8" methods="9" coveredmethods="9"/>
+      <line num="2" count="1" type="stmt"/>
+      <line num="6" count="8" type="stmt"/>
+      <line num="8" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="12" count="7" type="stmt"/>
+      <line num="13" count="7" type="stmt"/>
+      <line num="18" count="2" type="stmt"/>
+      <line num="20" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="21" count="1" type="stmt"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="29" count="1" type="stmt"/>
+      <line num="34" count="2" type="stmt"/>
+      <line num="36" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="37" count="1" type="stmt"/>
+      <line num="40" count="1" type="stmt"/>
+      <line num="45" count="1" type="stmt"/>
+      <line num="50" count="2" type="stmt"/>
+      <line num="52" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="53" count="1" type="stmt"/>
+      <line num="56" count="1" type="stmt"/>
+      <line num="57" count="1" type="stmt"/>
+      <line num="59" count="1" type="stmt"/>
+      <line num="62" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
